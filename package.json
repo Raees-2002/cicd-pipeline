@@ -1,0 +1,27 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "CICD Demo",
+  "main": "index.js",
+  
+  
+  "scripts": {
+  "start": "node app.js",
+  "test": "node test.js"
+},
+
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/N4si/cicd-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/N4si/cicd-demo/issues"
+  },
+  "homepage": "https://github.com/N4si/cicd-demo#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
